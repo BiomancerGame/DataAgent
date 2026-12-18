@@ -1,0 +1,17 @@
+{
+  "name": "@dataagent/artifacts",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit false"
+  },
+  "dependencies": {
+    "@dataagent/contracts": "0.2.0",
+    "@dataagent/files": "0.2.0",
+    "@dataagent/metadata": "0.2.0"
+  }
+}
